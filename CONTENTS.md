@@ -5,7 +5,7 @@ Luau libraries for Roblox executors. Each project has its own folder with the co
 | Project | Description |
 | --- | --- |
 | [Esp](Esp) | Boxes, names, health bars, skeletons, tracers and more, each turned on with a flag |
-| [HookManager](HookManager) | Hook game metamethods and functions, then toggle or remove them whenever you want |
+| [HookManager](HookManager) | Safely secures hooks on game metamethods and functions and keeps them manageable, so you can toggle or remove them whenever you want |
 
 ## Layout
 
