@@ -144,12 +144,3 @@ The preview animates its health bar and always shows a state flag, so you can se
 | `ESP:Unload()` | Disconnects everything, removes all drawings and the GUI, and clears its state |
 | `ESP:CreatePreview(Viewport)` | Makes a preview. See Menu preview above |
 | `ESP.Flags` | The default flag table. Change values here if you're not using `Init` |
-
-### Requirements
-
-Your executor needs:
-- `getgenv` and `cloneref`
-- `isfile`, `isfolder`, `makefolder`, `readfile` and `writefile`
-- `getcustomasset`
-
-`gethui` is optional.

@@ -92,7 +92,3 @@ You can only have one handler per name or target. To swap a handler, unhook firs
 - **Calls from your own script still go through your handler.** The library doesn't filter by caller. If your handler indexes or calls the thing it hooks, it runs the hook again. Put `checkcaller()` first in the condition, or use `CallRoot` to reach the original directly.
 - **Handler errors don't show up anywhere.** They're caught and the original runs as if nothing happened. If a hook isn't doing anything, wrap the handler body in your own `pcall` and print the error.
 - **Errors during setup do show up.** Errors from `hookfunction`, `hookmetamethod` or `newcclosure` while a hook is being set up are passed back to whatever called `:Hook` or `:HookFunction`.
-
-### Requirements
-
-Your executor needs `hookfunction`, `hookmetamethod`, `getrawmetatable`, `newcclosure` and `iscclosure`. `restorefunction` is used for unhooking if it's there. If `oth` (`hook`, `unhook` and `get_root_callback`) is there, it's tried first for C closures, with `hookfunction` or `hookmetamethod` as the fallback.
