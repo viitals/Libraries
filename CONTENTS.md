@@ -1,6 +1,6 @@
-# Contents
+# Table of Contents
 
-Luau libraries for Roblox executors. Each project has its own folder with the code and a README.
+Luau libraries for Roblox executors.
 
 | Project | Description |
 | --- | --- |
